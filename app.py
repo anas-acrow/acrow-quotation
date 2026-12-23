@@ -25,64 +25,19 @@ BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 DB_PATH = os.path.join(BASE_DIR, "acrow_enterprise.db")
 LOGO_PATH = next((os.path.join(BASE_DIR, f) for f in ["acrow_logo.png", "logo.png", "logo.jpg"] if os.path.exists(os.path.join(BASE_DIR, f))), "")
 
-DEFAULT_ODOO_URL = "https://acwodoobranches-acrow-branches.odoo.com"
+DEFAULT_ODOO_URL = "https://odoo.com"
 DEFAULT_ODOO_DB = "acwodoobranches-acrow-branches-prd-25647560"
 
 DEFAULT_SALE_TERMS = {
-    "sec1": """1. Prices : As shown in Omani Riyal including transportation to site.
-2. Payment : 15% Advance payment Balance against Irrevocable L.C 30 days from the date of Invoice.
-3. Delivery : Within (4-6) weeks from the latest date of receiving the Purchase Order.
-4. Validity of Quotation : 30 days from Quotation date.
-5. Taxes if applicable will be added extra.""",
-    "sec2": """1. Design of the Scaffolding and Formwork for the project for the above mentioned items.
-2. Submit full set of Shop drawings for the Scaffolding and Formwork for the project.
-3. Submit full set of assembly drawings for the Scaffolding and Formwork for the project.
-4. Provide on-site training for the client's crew during the erection, assembly and installation.
-5. Transportation of the materials from Acrow's store to site.""",
-    "sec3": """1. Assembly and disassembly of formwork.
-2. PVC-Tubes and cones for Formwork Ties.
-3. Costs for Official Approvals or Inspections.
-4. Safety nets and weather protection panels.
-5. Off loading at the site.
-6. Screws, nails, tools or any consumables."""
+    "sec1": "1. Prices : As shown in Omani Riyal including transportation to site.\n2. Payment : 15% Advance payment Balance against Irrevocable L.C 30 days from the date of Invoice.\n3. Delivery : Within (4-6) weeks from the latest date of receiving the Purchase Order.\n4. Validity of Quotation : 30 days from Quotation date.\n5. Taxes if applicable will be added extra.",
+    "sec2": "1. Design of the Scaffolding and Formwork for the project for the above mentioned items.\n2. Submit full set of Shop drawings for the Scaffolding and Formwork for the project for the above mentioned items.\n3. Submit full set of assembly drawings for the Scaffolding and Formwork for the project for the above mentioned items.\n4. Provide on-site training for the client's crew during the erection, assembly and installation of the Scaffolding and Formwork for the project for the above mentioned items.\n5. Provide well inspection before casting concrete of each element for the first time for the above mentioned items.\n6. Submit a casting certificate before pouring the concrete element for the first time for the above mentioned items.\n7. Transportation of the materials from Acrow's store to site.",
+    "sec3": "1. Assembly and disassembly of formwork.\n2. PVC-Tubes and cones for Formwork Ties.\n3. Costs for Official Approvals or Inspections.\n4. Safety nets and weather protection panels.\n5. Off loading at the site.\n6. Loading and packing for the materials for the return shipment.\n7. Transportation of the materials from Acrow's store to site & Transportation of the materials from the site to Acrow's store.\n8. Box outs and any timber work.\n9. Timber guard Rails and boards, ladders, hatches.\n10. Tubes and Fittings.\n11. Cleaning of the materials before returning back to Acrow.\n12. Screws, nails, tools or any consumables.\n13. Timber for platform."
 }
 
 DEFAULT_RENTAL_TERMS = {
-    "sec1": """1. Prices: As shown in Omani Riyal Before VAT including transportation to site.
-2. Payment: On Monthly basis, within 30 days from the date of the submission of the Invoice.
-3. Delivery: Within (02:03) weeks from the latest date of receiving the Purchase Order.
-4. Validity of Quotation: 07 days from Quotation date.
-5. The Rental Period shall be calculated from the day the material is delivered to site and will end on the date Material is received back in ACROW yard.
-6. Any Discrepancy regarding the materials or the condition of the materials should be notified to Acrow within the same day of receiving the materials.
-7. Acrow shall submit a priced item list for the purchase value of the rented materials and in the case of some of the materials is deemed as Lost or Damaged, the client shall pay to Acrow the Value of the materials immediately as mentioned in the priced list.
-8. The Rented materials must be returned in a good condition, the parts which are returned with defects or damage will be invoiced to the client with the price mentioned.
-9. The Rented materials must be returned in a usable condition, i.e. free of any concrete and well cleaned.
-10. The least period for renting is 3 month.
-11. One Month Rental Amount shall be paid in advance.
-12. The client must submit guarantee cheque equivalent to the agreed selling price of the materials, and will be returned back after receiving back the rented materials.
-13. The client must pay the renting fees monthly according to renting invoice issued by Acrow at the end of each month.
-14. The site stores must arrange with us for receiving the material before sending within 48 Hours.
-15. After unloading the material in our store we needs 2 days for checking, counting and approve receipt materials.""",
-    "sec2": """1. Design of the Scaffolding and Formwork for the project for the above mentioned items.
-2. Submit full set of Shop drawings for the Scaffolding and Formwork for the project.
-3. Submit full set of assembly drawings for the Scaffolding and Formwork for the project.
-4. Provide on-site training for the client's crew during the erection, assembly and installation of the Scaffolding and Formwork.
-5. Provide well inspection before casting concrete of each element for the first time for the above mentioned items.
-6. Submit a casting certificate before pouring the concrete element for the first time for the above mentioned items.
-7. Transportation of the materials from Acrow's store to site.""",
-    "sec3": """1. Assembly and disassembly of formwork.
-2. PVC-Tubes and cones for Formwork Ties.
-3. Costs for Official Approvals or Inspections.
-4. Safety nets and weather protection panels.
-5. Off loading at the site.
-6. Loading and packing for the materials for the return shipment.
-7. Transportation of the materials from Acrow's store to site & Transportation of the materials from the site to Acrow's store.
-8. Box outs and any timber work.
-9. Timber guard Rails and boards, ladders, hatches.
-10. Beam Side Formwork.
-11. Cleaning of the materials before returning back to Acrow.
-12. Screws, nails, tools or any consumables, Power Tools Power Screw driver Power Wrench.
-13. Timber for platform & Beam Side Formwork."""
+    "sec1": "1. Prices: As shown in Omani Riyal Before VAT including transportation to site.\n2. Payment: On Monthly basis, within 30 days from the date of the submission of the Invoice.\n3. Delivery: Within (02:03) weeks from the latest date of receiving the Purchase Order.\n4. Validity of Quotation: 07 days from Quotation date.\n5. The Rental Period shall be calculated from the day the material is delivered to site and will end on the date Material is received back in ACROW yard.\n6. Any Discrepancy regarding the materials or the condition of the materials should be notified to Acrow within the same day of receiving the materials.\n7. Acrow shall submit a priced item list for the purchase value of the rented materials and in the case of some of the materials is deemed as Lost or Damaged, the client shall pay to Acrow the Value of the materials immediately as mentioned in the priced list.\n8. The Rented materials must be returned in a good condition, the parts which are returned with defects or damage will be invoiced to the client with the price mentioned.\n9. The Rented materials must be returned in a usable condition, i.e. free of any concrete and well cleaned.\n10. The least period for renting is 3 month.\n11. One Month Rental Amount shall be paid in advance.\n12. The client must submit guarantee cheque equivalent to the agreed selling price of the materials, and will be returned back after receiving back the rented materials.\n13. The client must pay the renting fees monthly according to renting invoice issued by Acrow at the end of each month.\n14. The site stores must arrange with us for receiving the material before sending within 48 Hours.\n15. After unloading the material in our store we needs 2 days for checking, counting and approve receipt materials.",
+    "sec2": DEFAULT_SALE_TERMS["sec2"],
+    "sec3": DEFAULT_SALE_TERMS["sec3"]
 }
 
 def hash_pw(pw):
@@ -91,31 +46,17 @@ def hash_pw(pw):
 def init_db():
     conn = sqlite3.connect(DB_PATH)
     c = conn.cursor()
-    c.execute("""CREATE TABLE IF NOT EXISTS users (
-        id INTEGER PRIMARY KEY AUTOINCREMENT, email TEXT UNIQUE, full_name TEXT, password_hash TEXT, role TEXT)""")
-    c.execute("""CREATE TABLE IF NOT EXISTS sections (
-        id INTEGER PRIMARY KEY AUTOINCREMENT, name TEXT UNIQUE)""")
-    c.execute("""CREATE TABLE IF NOT EXISTS items (
-        id INTEGER PRIMARY KEY AUTOINCREMENT, section_id INTEGER, item_code TEXT, item_name TEXT, weight REAL, sale_price REAL, rental_daily REAL)""")
-    c.execute("""CREATE TABLE IF NOT EXISTS clients (
-        id INTEGER PRIMARY KEY AUTOINCREMENT, name TEXT UNIQUE, email TEXT, phone TEXT)""")
-    c.execute("""CREATE TABLE IF NOT EXISTS projects (
-        id INTEGER PRIMARY KEY AUTOINCREMENT, client_id INTEGER, project_name TEXT, UNIQUE(client_id, project_name))""")
-    c.execute("""CREATE TABLE IF NOT EXISTS gallery (
-        id INTEGER PRIMARY KEY AUTOINCREMENT, title TEXT, image_b64 TEXT)""")
-    c.execute("""CREATE TABLE IF NOT EXISTS settings (
-        key TEXT PRIMARY KEY, value TEXT)""")
-    c.execute("""CREATE TABLE IF NOT EXISTS quotations (
-        id INTEGER PRIMARY KEY AUTOINCREMENT, quote_no TEXT UNIQUE, quote_date TEXT, quote_type TEXT,
-        client_name TEXT, project_name TEXT, attention TEXT, currency TEXT, discount_pct REAL, vat_pct REAL,
-        subtotal REAL, grand_total REAL, prepared_by TEXT, items_json TEXT, sections_json TEXT, terms_json TEXT, img_b64 TEXT)""")
+    c.execute('''CREATE TABLE IF NOT EXISTS users (id INTEGER PRIMARY KEY AUTOINCREMENT, email TEXT UNIQUE, full_name TEXT, password_hash TEXT, role TEXT)''')
+    c.execute('''CREATE TABLE IF NOT EXISTS sections (id INTEGER PRIMARY KEY AUTOINCREMENT, name TEXT UNIQUE)''')
+    c.execute('''CREATE TABLE IF NOT EXISTS items (id INTEGER PRIMARY KEY AUTOINCREMENT, section_id INTEGER, item_code TEXT, item_name TEXT, weight REAL, sale_price REAL, rental_daily REAL)''')
+    c.execute('''CREATE TABLE IF NOT EXISTS clients (id INTEGER PRIMARY KEY AUTOINCREMENT, name TEXT UNIQUE, email TEXT, phone TEXT)''')
+    c.execute('''CREATE TABLE IF NOT EXISTS projects (id INTEGER PRIMARY KEY AUTOINCREMENT, client_id INTEGER, project_name TEXT, UNIQUE(client_id, project_name))''')
+    c.execute('''CREATE TABLE IF NOT EXISTS gallery (id INTEGER PRIMARY KEY AUTOINCREMENT, title TEXT, image_b64 TEXT)''')
+    c.execute('''CREATE TABLE IF NOT EXISTS settings (key TEXT PRIMARY KEY, value TEXT)''')
+    c.execute('''CREATE TABLE IF NOT EXISTS quotations (id INTEGER PRIMARY KEY AUTOINCREMENT, quote_no TEXT UNIQUE, quote_date TEXT, quote_type TEXT, client_name TEXT, project_name TEXT, attention TEXT, currency TEXT, discount_pct REAL, vat_pct REAL, subtotal REAL, grand_total REAL, prepared_by TEXT, items_json TEXT, sections_json TEXT, terms_json TEXT, img_b64 TEXT)''')
     
-    c.execute("INSERT OR IGNORE INTO users (email, full_name, password_hash, role) VALUES (?, ?, ?, ?)",
-              ("anas.kanaan@acrow.co", "Anas Kanaan", hash_pw("Acrow@2026"), "Admin"))
+    c.execute("INSERT OR IGNORE INTO users (email, full_name, password_hash, role) VALUES (?, ?, ?, ?)", ("anas.kanaan@acrow.co", "Anas Kanaan", hash_pw("Acrow@2026"), "Admin"))
     c.execute("UPDATE users SET role='Admin' WHERE LOWER(email) IN ('anas.kanaan@acrow.co', 'admin')")
-    c.execute("INSERT OR IGNORE INTO users (email, full_name, password_hash, role) VALUES (?, ?, ?, ?)",
-              ("admin", "System Admin", hash_pw("Acrow@2026"), "Admin"))
-    
     c.execute("INSERT OR IGNORE INTO settings (key, value) VALUES (?, ?)", ("sale_terms", json.dumps(DEFAULT_SALE_TERMS)))
     c.execute("INSERT OR IGNORE INTO settings (key, value) VALUES (?, ?)", ("rental_terms", json.dumps(DEFAULT_RENTAL_TERMS)))
     c.execute("INSERT OR IGNORE INTO settings (key, value) VALUES (?, ?)", ("odoo_url", DEFAULT_ODOO_URL))
@@ -137,28 +78,40 @@ def set_setting(key, value):
     conn.execute("INSERT OR REPLACE INTO settings (key, value) VALUES (?, ?)", (key, str(value)))
     conn.commit()
     conn.close()
+def discover_odoo_db(url, fallback_db):
+    try:
+        r = requests.post(f"{url.rstrip('/')}/web/database/list", json={"jsonrpc": "2.0", "params": {}}, timeout=5).json()
+        dbs = r.get("result", [])
+        if dbs:
+            return dbs[0]
+    except:
+        pass
+    return fallback_db
 
 def odoo_authenticate(url, db, login, password):
+    active_db = discover_odoo_db(url, db)
     try:
         endpoint = f"{url.rstrip('/')}/web/session/authenticate"
-        payload = {"jsonrpc": "2.0", "params": {"db": db, "login": login, "password": password}}
+        payload = {"jsonrpc": "2.0", "params": {"db": active_db, "login": login, "password": password}}
         resp = requests.post(endpoint, json=payload, timeout=10).json()
         res = resp.get("result")
         if res and res.get("uid"):
+            if active_db != db:
+                set_setting("odoo_db", active_db)
             return True, res.get("name", login), res.get("uid")
-        return False, resp.get("error", {}).get("data", {}).get("message", "Invalid credentials"), None
+        return False, "Invalid credentials", None
     except Exception as e:
         return False, str(e), None
 
 def sync_odoo_data(url, db, login, password):
-    ok, msg, uid = odoo_authenticate(url, db, login, password)
+    active_db = discover_odoo_db(url, db)
+    ok, msg, uid = odoo_authenticate(url, active_db, login, password)
     if not ok:
-        return False, f"Failed: {msg}"
+        return False, f"فشل الاتصال بأودو: {msg}"
     try:
         endpoint = f"{url.rstrip('/')}/web/dataset/call_kw"
         session = requests.Session()
-        session.post(f"{url.rstrip('/')}/web/session/authenticate", json={"jsonrpc": "2.0", "params": {"db": db, "login": login, "password": password}})
-        
+        session.post(f"{url.rstrip('/')}/web/session/authenticate", json={"jsonrpc": "2.0", "params": {"db": active_db, "login": login, "password": password}})
         def call_odoo(model, method, args, kwargs=None):
             r = session.post(endpoint, json={"jsonrpc": "2.0", "params": {"model": model, "method": method, "args": args, "kwargs": kwargs or {}}}).json()
             return r.get("result", [])
@@ -184,41 +137,26 @@ def sync_odoo_data(url, db, login, password):
                     cid = c.execute("SELECT id FROM clients WHERE name=?", (pid[1],)).fetchone()[0]
                 c.execute("INSERT OR IGNORE INTO projects (client_id, project_name) VALUES (?, ?)", (cid, proj[1]))
                 proj_count += 1
-
-        users = call_odoo("res.users", "search_read", [[["share", "=", False]]], {"fields": ["name", "login"], "limit": 100})
-        for u in users:
-            em = str(u.get("login", "")).lower()
-            if "@" in em:
-                role_val = "Admin" if em == "anas.kanaan@acrow.co" else "Sales"
-                c.execute("INSERT OR IGNORE INTO users (email, full_name, password_hash, role) VALUES (?, ?, ?, ?)",
-                          (em, u["name"], hash_pw("Acrow@2026"), role_val))
         conn.commit()
         conn.close()
-        return True, f"Synced {len(partners)} clients, {proj_count} projects, {len(users)} users!"
+        return True, f"تم بنجاح سحب {len(partners)} عميل و {proj_count} سجل مشروع!"
     except Exception as e:
-        return False, str(e)
+        return False, f"خطأ أثناء السحب: {str(e)}"
 
 def generate_quotation_html(q_data):
     logo_html = ""
     if LOGO_PATH and os.path.exists(LOGO_PATH):
         with open(LOGO_PATH, "rb") as f:
             b64_logo = base64.b64encode(f.read()).decode()
-        logo_html = f'<img src="data:image/png;base64,{b64_logo}" style="height:65px;"/>'
+        logo_html = f'<img src="data:image/png;base64,{b64_logo}" style="height:55px;"/>'
 
     bg_style = ""
     if q_data.get("img_b64"):
-        bg_style = f"background-image: linear-gradient(rgba(255,255,255,0.82), rgba(255,255,255,0.82)), url('data:image/png;base64,{q_data['img_b64']}'); background-size: cover; background-position: center;"
+        bg_style = f"background-image: linear-gradient(rgba(255,255,255,0.86), rgba(255,255,255,0.86)), url('data:image/png;base64,{q_data['img_b64']}'); background-size: cover; background-position: center;"
 
     rows_html = ""
     for idx, sec in enumerate(q_data["sections"], 1):
-        rows_html += f"""
-        <tr>
-            <td>{idx}</td>
-            <td style="text-align:left; font-weight:bold;">{sec['section']}</td>
-            <td>1 Lot</td>
-            <td>{sec['total']:,.2f}</td>
-            <td>{sec['total']:,.2f}</td>
-        </tr>"""
+        rows_html += f'<tr><td>{idx}</td><td style="text-align:left; font-weight:bold;">{sec["section"]}</td><td>1 Lot</td><td>{sec["total"]:,.2f}</td><td>{sec["total"]:,.2f}</td></tr>'
 
     terms = q_data["terms"]
     basis_title = "TERMS AND CONDITIONS OF QUOTATION ON PURCHASE BASIS" if q_data["quote_type"] == "Sale" else "TERMS AND CONDITIONS OF QUOTATION ON HIRE BASIS"
@@ -232,25 +170,28 @@ def generate_quotation_html(q_data):
 
     return f"""<!DOCTYPE html>
 <html><head><meta charset="utf-8"><style>
-body {{ font-family: Arial, sans-serif; margin: 0; padding: 15px; color: #111; }}
-.page-border {{ border: 2px solid #1A2B4C; padding: 20px; max-width: 900px; margin: auto; }}
-.header {{ display: flex; justify-content: space-between; align-items: center; border-bottom: 3px solid #D32F2F; padding-bottom: 10px; margin-bottom: 15px; }}
-.q-title {{ font-size: 26px; font-weight: bold; color: #1A2B4C; }}
-.info-grid {{ width: 100%; border-collapse: collapse; margin-bottom: 15px; font-size: 13px; }}
-.info-grid td {{ padding: 6px 8px; border: 1px solid #ccc; }}
-.offer-box {{ border: 1.5px solid #1A2B4C; padding: 15px; margin-bottom: 15px; {bg_style} }}
-.items-tbl {{ width: 100%; border-collapse: collapse; font-size: 13px; text-align: center; background: rgba(255,255,255,0.75); }}
-.items-tbl th {{ background: #1A2B4C; color: #fff; padding: 8px; border: 1px solid #1A2B4C; }}
-.items-tbl td {{ padding: 8px; border: 1px solid #999; }}
-.totals-tbl {{ width: 320px; margin-left: auto; margin-top: 12px; border-collapse: collapse; font-size: 13px; background: rgba(255,255,255,0.9); }}
-.totals-tbl td {{ padding: 6px; border: 1px solid #999; }}
-.terms-box {{ border: 1.5px solid #1A2B4C; margin-top: 15px; font-size: 11px; line-height: 1.45; }}
-.terms-hdr {{ background: #1A2B4C; color: #fff; font-weight: bold; text-align: center; padding: 5px; font-size: 12px; }}
-.terms-body {{ padding: 8px 12px; }}
-@media print {{ .no-print {{ display: none; }} }}
+* {{ -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; box-sizing: border-box; }}
+@page {{ size: A4; margin: 6mm; }}
+body {{ font-family: Arial, sans-serif; margin: 0; padding: 5px; color: #111; background: #fff; }}
+.page-border {{ border: 2px solid #1A2B4C; padding: 12px 16px; max-width: 820px; margin: auto; }}
+.header {{ display: flex; justify-content: space-between; align-items: center; border-bottom: 3px solid #D32F2F; padding-bottom: 6px; margin-bottom: 8px; }}
+.q-title {{ font-size: 22px; font-weight: bold; color: #1A2B4C; }}
+.info-grid {{ width: 100%; border-collapse: collapse; margin-bottom: 8px; font-size: 11.5px; }}
+.info-grid td {{ padding: 4px 7px; border: 1px solid #bbb; }}
+.offer-box {{ border: 1.5px solid #1A2B4C; padding: 10px; margin-bottom: 8px; {bg_style} }}
+.items-tbl {{ width: 100%; border-collapse: collapse; font-size: 11.5px; text-align: center; background: rgba(255,255,255,0.85); }}
+.items-tbl th {{ background-color: #1A2B4C !important; color: #ffffff !important; padding: 5px; border: 1px solid #1A2B4C; }}
+.items-tbl td {{ padding: 5px; border: 1px solid #999; }}
+.totals-tbl {{ width: 280px; margin-left: auto; margin-top: 8px; border-collapse: collapse; font-size: 11.5px; background: rgba(255,255,255,0.92); }}
+.totals-tbl td {{ padding: 4px 6px; border: 1px solid #999; }}
+.grand-row {{ background-color: #1A2B4C !important; color: #ffffff !important; font-size: 12.5px; }}
+.terms-box {{ border: 1.5px solid #1A2B4C; margin-top: 8px; font-size: 9.2px; line-height: 1.28; }}
+.terms-hdr {{ background-color: #1A2B4C !important; color: #ffffff !important; font-weight: bold; text-align: center; padding: 3px; font-size: 10px; }}
+.terms-body {{ padding: 5px 8px; }}
+@media print {{ .no-print {{ display: none !important; }} body {{ padding: 0; }} }}
 </style></head><body>
-<div class="no-print" style="text-align:center; margin-bottom:10px;">
-    <button onclick="window.print()" style="background:#D32F2F; color:#fff; border:none; padding:10px 25px; font-size:15px; border-radius:5px; cursor:pointer;">🖨️ Print / Save PDF</button>
+<div class="no-print" style="text-align:center; margin-bottom:8px;">
+    <button onclick="window.print()" style="background:#D32F2F; color:#fff; border:none; padding:9px 24px; font-size:14px; border-radius:5px; cursor:pointer; font-weight:bold;">🖨️ Print / Save PDF</button>
 </div>
 <div class="page-border">
     <div class="header">
@@ -271,7 +212,7 @@ body {{ font-family: Arial, sans-serif; margin: 0; padding: 15px; color: #111; }
             <tr><td><strong>Subtotal:</strong></td><td style="text-align:right;">{q_data['subtotal']:,.2f}</td></tr>
             <tr><td><strong>Discount ({q_data['discount_pct']}%):</strong></td><td style="text-align:right;">-{disc_amt:,.2f}</td></tr>
             <tr><td><strong>VAT ({q_data['vat_pct']}%):</strong></td><td style="text-align:right;">{vat_amt:,.2f}</td></tr>
-            <tr style="background:#1A2B4C; color:#fff; font-size:14px;"><td><strong>Grand Total:</strong></td><td style="text-align:right;"><strong>{q_data['grand_total']:,.2f} {q_data['currency']}</strong></td></tr>
+            <tr class="grand-row"><td><strong>Grand Total:</strong></td><td style="text-align:right;"><strong>{q_data['grand_total']:,.2f} {q_data['currency']}</strong></td></tr>
         </table>
     </div>
     <div class="terms-box">
@@ -280,32 +221,33 @@ body {{ font-family: Arial, sans-serif; margin: 0; padding: 15px; color: #111; }
         <div class="terms-hdr">ITEMS TO BE DELIVERED BY THE CLIENT</div><div class="terms-body">{sec3_html}</div>
     </div>
 </div></body></html>"""
-
 if "user" not in st.session_state:
     st.session_state.user = None
 if "lang" not in st.session_state:
-    st.session_state.lang = "EN"
+    st.session_state.lang = "AR"
 if "cart" not in st.session_state:
     st.session_state.cart = []
+if "print_mode_html" not in st.session_state:
+    st.session_state.print_mode_html = None
+if "editor_ver" not in st.session_state:
+    st.session_state.editor_ver = 0
 
 LANG = {
     "AR": {
         "title": "ACROW Quotation Price", "login_hdr": "تسجيل الدخول للنظام", "email": "البريد الإلكتروني أو اسم المستخدم",
-        "pw": "كلمة المرور", "login_btn": "دخول", "logout": "خروج", "welcome": "مرحباً",
-        "tab_quote": "📝 تجهيز عرض السعر", "tab_archive": "🗂️ أرشيف العروض",
+        "pw": "كلمة المرور", "login_btn": "دخول", "logout": "تسجيل خروج", "welcome": "مرحباً",
+        "tab_quote": "📝 تجهيز عرض السعر", "tab_archive": "🗂️ أرشيف عروض الأسعار",
         "tab_gallery": "🖼️ ألبوم المشاريع", "tab_admin": "⚙️ لوحة تحكم الأدمن",
         "q_type": "نوع العرض", "sale": "بيع (Sale)", "rental": "إيجار (Rental)",
         "duration": "مدة الإيجار", "custom_days": "عدد الأيام المخصص", "client": "اسم العميل",
         "project": "اسم المشروع", "attn": "عناية السيد (Attention)", "curr": "العملة",
         "disc": "الخصم (%)", "vat": "الضريبة VAT (%)", "sec": "اختر السكشن",
-        "add_btn": "➕ إضافة الكميات للكوتيشن", "preview": "👁️ معاينة قبل الطباعة",
-        "download": "📥 تحميل الكوتيشن (HTML/PDF)", "outlook": "📧 إرسال عبر Outlook",
-        "save_q": "💾 حفظ في الأرشيف", "img_lbl": "🖼️ صورة العرض:",
-        "img_none": "بدون صورة", "img_gal": "من ألبوم الشركة", "img_dev": "رفع من الجهاز",
-        "sec_sum": "ملخص السكشنات المختارة:", "grand_tot": "الإجمالي النهائي",
-        "edit_terms": "📜 تعديل شروط العرض الحالية (اختياري)",
-        "sec_items_btn": "📦 المواد", "sec_items_hdr": "مواد السكشن المختارة (تعديل / حذف):",
-        "save_sec_items": "💾 تحديث كميات السكشن"
+        "add_btn": "➕ إضافة / تحديث الكميات", "open_print": "🖨️ فتح صفحة المعاينة والطباعة المستقلة",
+        "back_edit": "⬅️ العودة لتعديل العرض", "download": "📥 تحميل الكوتيشن (HTML/PDF)",
+        "outlook": "📧 إرسال عبر Outlook", "save_q": "💾 حفظ الكوتيشن في الأرشيف",
+        "img_lbl": "🖼️ صورة العرض:", "no_img": "بدون صورة", "gal_img": "من ألبوم الشركة", "dev_img": "رفع من الجهاز",
+        "sec_sum": "ملخص السكشنات المختارة:", "grand_tot": "الإجمالي النهائي", "edit_terms": "📜 تعديل شروط العرض الحالية (اختياري)",
+        "sec_items_btn": "📦 المواد"
     },
     "EN": {
         "title": "ACROW Quotation Price", "login_hdr": "System Login", "email": "Email or Username",
@@ -316,29 +258,26 @@ LANG = {
         "duration": "Rental Duration", "custom_days": "Custom Days", "client": "Client Name",
         "project": "Project Name", "attn": "Attention", "curr": "Currency",
         "disc": "Discount (%)", "vat": "VAT (%)", "sec": "Select Section",
-        "add_btn": "➕ Add Selected Items", "preview": "👁️ Print Preview",
-        "download": "📥 Download Quotation (HTML/PDF)", "outlook": "📧 Send via Outlook",
-        "save_q": "💾 Save to Archive", "img_lbl": "🖼️ Offer Image:",
-        "img_none": "No Image", "img_gal": "From Company Gallery", "img_dev": "Upload from Device",
-        "sec_sum": "Selected Sections Summary:", "grand_tot": "Grand Total",
-        "edit_terms": "📜 Edit Current Quotation Terms (Optional)",
-        "sec_items_btn": "📦 Items", "sec_items_hdr": "Selected Section Items (Edit / Remove):",
-        "save_sec_items": "💾 Update Section Items"
+        "add_btn": "➕ Add / Update Quantities", "open_print": "🖨️ Open Full-Screen Print View",
+        "back_edit": "⬅️ Back to Edit Quotation", "download": "📥 Download Quotation (HTML/PDF)",
+        "outlook": "📧 Send via Outlook", "save_q": "💾 Save to Archive",
+        "img_lbl": "🖼️ Offer Image:", "no_img": "No Image", "gal_img": "From Company Gallery", "dev_img": "Upload from Device",
+        "sec_sum": "Selected Sections Summary:", "grand_tot": "Grand Total", "edit_terms": "📜 Edit Current Quotation Terms (Optional)",
+        "sec_items_btn": "📦 Items"
     }
 }
 
 if not st.session_state.user:
     col_l1, col_l2, col_l3 = st.columns([1, 1.2, 1])
     with col_l2:
-        lang_sel = st.selectbox("🌐 Language / اللغة", ["English (EN)", "العربية (AR)"], index=0 if st.session_state.lang == "EN" else 1)
-        st.session_state.lang = "EN" if "EN" in lang_sel else "AR"
+        st.session_state.lang = st.selectbox("🌐 Language / اللغة", ["AR", "EN"], index=0 if st.session_state.lang == "AR" else 1, key="login_lang_sel")
         T = LANG[st.session_state.lang]
         if LOGO_PATH:
-            st.image(LOGO_PATH, width=200)
+            st.image(LOGO_PATH, width=180)
         st.subheader(T["login_hdr"])
-        u_in = st.text_input(T["email"])
-        p_in = st.text_input(T["pw"], type="password")
-        if st.button(T["login_btn"], type="primary", use_container_width=True):
+        u_in = st.text_input(T["email"], key="login_u_in")
+        p_in = st.text_input(T["pw"], type="password", key="login_p_in")
+        if st.button(T["login_btn"], type="primary", use_container_width=True, key="login_submit_btn"):
             conn = sqlite3.connect(DB_PATH)
             row = conn.execute("SELECT email, full_name, password_hash, role FROM users WHERE LOWER(email)=?", (u_in.strip().lower(),)).fetchone()
             conn.close()
@@ -348,8 +287,8 @@ if not st.session_state.user:
             else:
                 ok, o_name, _ = odoo_authenticate(get_setting("odoo_url"), get_setting("odoo_db"), u_in.strip(), p_in)
                 if ok:
-                    r_assigned = "Admin" if u_in.strip().lower() in ["anas.kanaan@acrow.co", "admin"] else "Sales"
-                    st.session_state.user = {"email": u_in.strip(), "name": o_name, "role": r_assigned}
+                    role_assigned = "Admin" if u_in.strip().lower() in ["anas.kanaan@acrow.co", "admin"] else "Sales"
+                    st.session_state.user = {"email": u_in.strip(), "name": o_name, "role": role_assigned}
                     st.rerun()
                 else:
                     st.error("بيانات الدخول غير صحيحة / Invalid credentials")
@@ -358,45 +297,83 @@ if not st.session_state.user:
 T = LANG[st.session_state.lang]
 u = st.session_state.user
 
+if st.session_state.print_mode_html:
+    if st.button(T["back_edit"], type="primary", key="back_from_print_btn"):
+        st.session_state.print_mode_html = None
+        st.rerun()
+    st.components.v1.html(st.session_state.print_mode_html, height=1180, scrolling=True)
+    st.stop()
+
+is_ar = st.session_state.lang == "AR"
 logo_b64_hdr = ""
 if LOGO_PATH and os.path.exists(LOGO_PATH):
     with open(LOGO_PATH, "rb") as f:
         logo_b64_hdr = base64.b64encode(f.read()).decode()
 
-flex_dir = "row-reverse" if st.session_state.lang == "AR" else "row"
+logo_box_html = f'<div style="background:white; padding:6px 14px; border-radius:6px;"><img src="data:image/png;base64,{logo_b64_hdr}" style="height:45px;"/></div>' if logo_b64_hdr else ""
+banner_dir = "row-reverse" if is_ar else "row"
+
 st.markdown(f"""
-<div style="background:#1A2B4C; border-bottom:4px solid #D32F2F; padding:12px 20px; border-radius:8px; display:flex; flex-direction:{flex_dir}; justify-content:space-between; align-items:center; margin-bottom:15px;">
-    <div style="background:#fff; padding:6px 12px; border-radius:6px;">
-        <img src="data:image/png;base64,{logo_b64_hdr}" style="height:48px; display:block;"/>
+<div style="background:#1A2B4C; border-bottom:4px solid #D32F2F; padding:12px 20px; border-radius:8px; display:flex; flex-direction:{banner_dir}; justify-content:space-between; align-items:center; margin-bottom:12px;">
+    {logo_box_html}
+    <div style="text-align:{'right' if is_ar else 'left'}; color:white;">
+        <h2 style="margin:0; color:white; font-size:24px;">{T['title']}</h2>
+        <div style="font-size:13px; opacity:0.9;">👋 {T['welcome']}, <strong>{u['name']}</strong> ({u['role']})</div>
     </div>
-    <div style="color:#fff; text-align:center;">
-        <div style="font-size:22px; font-weight:bold;">{T['title']}</div>
-        <div style="font-size:13px; color:#ddd;">👋 {T['welcome']}, <strong>{u['name']}</strong> ({u['role']})</div>
-    </div>
-    <div style="width:100px;"></div>
 </div>
 """, unsafe_allow_html=True)
 
-top_c1, top_c2, top_c3 = st.columns([6, 1.2, 1])
-with top_c2:
-    new_lang = st.selectbox("🌐", ["EN", "AR"], index=0 if st.session_state.lang == "EN" else 1, label_visibility="collapsed")
+c_sp, c_lang, c_out = st.columns([4, 1, 1.2])
+with c_lang:
+    new_lang = st.selectbox("🌐", ["AR", "EN"], index=0 if is_ar else 1, label_visibility="collapsed", key="top_lang_sel")
     if new_lang != st.session_state.lang:
         st.session_state.lang = new_lang
         st.rerun()
-with top_c3:
-    if st.button(T["logout"], use_container_width=True):
+with c_out:
+    if st.button(T["logout"], use_container_width=True, key="logout_btn"):
         st.session_state.user = None
         st.rerun()
-
 tabs_list = [T["tab_quote"], T["tab_archive"], T["tab_gallery"]]
 if u["role"] == "Admin":
     tabs_list.append(T["tab_admin"])
 tabs = st.tabs(tabs_list)
 
+@st.dialog("📦 تفاصيل وتعديل مواد السكشن / Section Items", width="large")
+def open_section_items_dialog(target_sec, curr_symbol):
+    st.markdown(f"### {target_sec}")
+    sec_items = [x for x in st.session_state.cart if x["section"] == target_sec]
+    if not sec_items:
+        st.info("لا توجد مواد في هذا السكشن.")
+        return
+    df_s = pd.DataFrame(sec_items)
+    ed_s = st.data_editor(
+        df_s[["code", "name", "unit_price", "qty", "total"]],
+        column_config={
+            "code": st.column_config.TextColumn("Code", disabled=True),
+            "name": st.column_config.TextColumn("Item Name", disabled=True),
+            "unit_price": st.column_config.NumberColumn(f"Price ({curr_symbol})", disabled=True, format="%.3f"),
+            "qty": st.column_config.NumberColumn("Qty (0 = حذف)", min_value=0, step=1),
+            "total": st.column_config.NumberColumn("Total", disabled=True, format="%.2f")
+        },
+        hide_index=True, use_container_width=True, key=f"dlg_ed_{target_sec}"
+    )
+    if st.button("💾 حفظ تعديلات هذا السكشن", type="primary", use_container_width=True, key=f"dlg_save_{target_sec}"):
+        other_items = [x for x in st.session_state.cart if x["section"] != target_sec]
+        updated_sec = []
+        for _, r in ed_s.iterrows():
+            if int(r["qty"]) > 0:
+                updated_sec.append({
+                    "section": target_sec, "code": r["code"], "name": r["name"],
+                    "qty": int(r["qty"]), "unit_price": float(r["unit_price"]),
+                    "total": float(r["unit_price"]) * int(r["qty"])
+                })
+        st.session_state.cart = other_items + updated_sec
+        st.rerun()
+
 with tabs[0]:
-    c_left, c_right = st.columns([1.2, 1])
+    c_left, c_right = st.columns([1.25, 1])
     with c_left:
-        q_type_lbl = st.radio(T["q_type"], [T["sale"], T["rental"]], horizontal=True)
+        q_type_lbl = st.radio(T["q_type"], [T["sale"], T["rental"]], horizontal=True, key="main_q_type_radio")
         q_type = "Sale" if q_type_lbl == T["sale"] else "Rental"
         
         rental_days = 1
@@ -404,10 +381,10 @@ with tabs[0]:
         if q_type == "Rental":
             r1, r2 = st.columns(2)
             with r1:
-                dur_opt = st.selectbox(T["duration"], ["30 Days (1 Month)", "60 Days (2 Months)", "90 Days (3 Months)", "120 Days (4 Months)", "Custom Days"])
+                dur_opt = st.selectbox(T["duration"], ["30 Days (1 Month)", "60 Days (2 Months)", "90 Days (3 Months)", "120 Days (4 Months)", "Custom Days"], key="rent_dur_sel")
             with r2:
                 if dur_opt == "Custom Days":
-                    rental_days = st.number_input(T["custom_days"], min_value=1, value=150)
+                    rental_days = st.number_input(T["custom_days"], min_value=1, value=150, key="rent_cust_days")
                 else:
                     rental_days = int(dur_opt.split()[0])
             rental_label = f"({rental_days} Days)"
@@ -415,13 +392,13 @@ with tabs[0]:
         conn = sqlite3.connect(DB_PATH)
         secs = pd.read_sql("SELECT id, name FROM sections ORDER BY name", conn)
         if not secs.empty:
-            sel_sec_name = st.selectbox(T["sec"], secs["name"].tolist())
+            sel_sec_name = st.selectbox(T["sec"], secs["name"].tolist(), key="main_sec_sel")
             sel_sec_id = int(secs[secs["name"] == sel_sec_name]["id"].iloc[0])
             df_it = pd.read_sql("SELECT id, item_code, item_name, sale_price, rental_daily FROM items WHERE section_id=?", conn, params=(sel_sec_id,))
             df_it["Quantity"] = 0
             
             price_col = "sale_price" if q_type == "Sale" else "rental_daily"
-            price_title = "Sale Price" if q_type == "Sale" else "Daily Rate"
+            price_title = "سعر البيع" if q_type == "Sale" else "سعر اليوم"
             
             edited = st.data_editor(
                 df_it[["id", "item_code", "item_name", price_col, "Quantity"]],
@@ -432,24 +409,31 @@ with tabs[0]:
                     price_col: st.column_config.NumberColumn(price_title, min_value=0.0, format="%.3f"),
                     "Quantity": st.column_config.NumberColumn("Qty", min_value=0, step=1)
                 },
-                hide_index=True, use_container_width=True, height=380
+                hide_index=True, use_container_width=True, height=360,
+                key=f"item_ed_{sel_sec_id}_{st.session_state.editor_ver}"
             )
-            if st.button(T["add_btn"], type="primary", use_container_width=True):
+            if st.button(T["add_btn"], type="primary", use_container_width=True, key="add_items_btn"):
                 chosen = edited[edited["Quantity"] > 0]
-                for _, r in chosen.iterrows():
-                    unit_p = float(r[price_col]) * (rental_days if q_type == "Rental" else 1)
-                    st.session_state.cart.append({
-                        "section": sel_sec_name, "code": r["item_code"], "name": r["item_name"],
-                        "qty": int(r["Quantity"]), "unit_price": unit_p, "total": unit_p * int(r["Quantity"])
-                    })
-                st.success(f"Added {len(chosen)} items!")
+                if not chosen.empty:
+                    for _, r in chosen.iterrows():
+                        unit_p = float(r[price_col]) * (rental_days if q_type == "Rental" else 1)
+                        new_entry = {
+                            "section": sel_sec_name, "code": r["item_code"], "name": r["item_name"],
+                            "qty": int(r["Quantity"]), "unit_price": unit_p, "total": unit_p * int(r["Quantity"])
+                        }
+                        existing_idx = next((i for i, x in enumerate(st.session_state.cart) if x["section"] == sel_sec_name and x["code"] == r["item_code"]), None)
+                        if existing_idx is not None:
+                            st.session_state.cart[existing_idx] = new_entry
+                        else:
+                            st.session_state.cart.append(new_entry)
+                    st.session_state.editor_ver += 1
+                    st.rerun()
         conn.close()
-
-    with c_right:
+with c_right:
         conn = sqlite3.connect(DB_PATH)
         clients_df = pd.read_sql("SELECT id, name, email FROM clients ORDER BY name", conn)
         client_names = ["-- Select Client --"] + clients_df["name"].tolist()
-        sel_client = st.selectbox(T["client"], client_names)
+        sel_client = st.selectbox(T["client"], client_names, key="q_client_sel")
         
         client_email = ""
         proj_list = ["-- General Project --"]
@@ -461,26 +445,26 @@ with tabs[0]:
                 proj_list = p_df["project_name"].tolist()
         conn.close()
 
-        sel_proj = st.selectbox(T["project"], proj_list)
+        sel_proj = st.selectbox(T["project"], proj_list, key="q_proj_sel")
         c_e1, c_e2 = st.columns(2)
         with c_e1:
-            attn = st.text_input(T["attn"])
-            curr = st.selectbox(T["curr"], ["OMR", "AED", "SAR", "QAR", "KWD", "BHD", "EGP", "JOD", "USD", "EUR"])
+            attn = st.text_input(T["attn"], key="q_attn_in")
+            curr = st.selectbox(T["curr"], ["OMR", "AED", "SAR", "QAR", "KWD", "BHD", "EGP", "JOD", "USD", "EUR"], key="q_curr_sel")
         with c_e2:
-            disc_pct = st.number_input(T["disc"], 0.0, 100.0, 0.0, 0.5)
-            vat_pct = st.number_input(T["vat"], 0.0, 50.0, 5.0, 1.0)
+            disc_pct = st.number_input(T["disc"], 0.0, 100.0, 0.0, 0.5, key="q_disc_in")
+            vat_pct = st.number_input(T["vat"], 0.0, 50.0, 5.0, 1.0, key="q_vat_in")
 
-        img_src = st.radio(T["img_lbl"], [T["img_none"], T["img_gal"], T["img_dev"]], horizontal=True)
+        img_src = st.radio(T["img_lbl"], [T["no_img"], T["gal_img"], T["dev_img"]], horizontal=True, key="offer_img_radio")
         chosen_img_b64 = ""
-        if img_src == T["img_gal"]:
+        if img_src == T["gal_img"]:
             conn = sqlite3.connect(DB_PATH)
             gal = pd.read_sql("SELECT title, image_b64 FROM gallery", conn)
             conn.close()
             if not gal.empty:
-                g_sel = st.selectbox("Select Image:", gal["title"].tolist())
+                g_sel = st.selectbox("Select Image:", gal["title"].tolist(), key="offer_gal_sel")
                 chosen_img_b64 = gal[gal["title"] == g_sel]["image_b64"].iloc[0]
-        elif img_src == T["img_dev"]:
-            up_f = st.file_uploader("Upload Image", type=["png", "jpg", "jpeg"])
+        elif img_src == T["dev_img"]:
+            up_f = st.file_uploader("Upload Image", type=["png", "jpg", "jpeg"], key="offer_dev_uploader")
             if up_f:
                 chosen_img_b64 = base64.b64encode(up_f.getvalue()).decode()
 
@@ -490,42 +474,13 @@ with tabs[0]:
             
             st.markdown(f"#### {T['sec_sum']}")
             for idx_s, s_row in sec_summary.iterrows():
-                sec_name_curr = s_row["section"]
                 sc1, sc2, sc3, sc4 = st.columns([2.2, 1, 0.85, 0.45])
-                sc1.write(f"**{sec_name_curr}**")
+                sc1.write(f"**{s_row['section']}**")
                 sc2.write(f"{s_row['total']:,.2f} {curr}")
-                with sc3:
-                    with st.popover(T["sec_items_btn"], use_container_width=True):
-                        st.markdown(f"**{T['sec_items_hdr']}**")
-                        sec_items_list = [item for item in st.session_state.cart if item["section"] == sec_name_curr]
-                        sec_items_df = pd.DataFrame(sec_items_list)
-                        ed_sec_items = st.data_editor(
-                            sec_items_df[["code", "name", "qty", "unit_price"]],
-                            column_config={
-                                "code": st.column_config.TextColumn("Code", disabled=True),
-                                "name": st.column_config.TextColumn("Item Name", disabled=True),
-                                "qty": st.column_config.NumberColumn("Qty", min_value=0, step=1),
-                                "unit_price": st.column_config.NumberColumn("Unit Price", min_value=0.0, format="%.3f")
-                            },
-                            hide_index=True, use_container_width=True, key=f"ed_pop_{idx_s}"
-                        )
-                        if st.button(T["save_sec_items"], key=f"btn_pop_{idx_s}", type="primary"):
-                            other_items = [item for item in st.session_state.cart if item["section"] != sec_name_curr]
-                            updated_sec_items = []
-                            for _, r_it in ed_sec_items.iterrows():
-                                if int(r_it["qty"]) > 0:
-                                    updated_sec_items.append({
-                                        "section": sec_name_curr,
-                                        "code": r_it["code"],
-                                        "name": r_it["name"],
-                                        "qty": int(r_it["qty"]),
-                                        "unit_price": float(r_it["unit_price"]),
-                                        "total": int(r_it["qty"]) * float(r_it["unit_price"])
-                                    })
-                            st.session_state.cart = other_items + updated_sec_items
-                            st.rerun()
+                if sc3.button(T["sec_items_btn"], key=f"view_sec_{idx_s}"):
+                    open_section_items_dialog(s_row["section"], curr)
                 if sc4.button("🗑️", key=f"del_sec_{idx_s}"):
-                    st.session_state.cart = [x for x in st.session_state.cart if x["section"] != sec_name_curr]
+                    st.session_state.cart = [x for x in st.session_state.cart if x["section"] != s_row["section"]]
                     st.rerun()
 
             subtotal = sec_summary["total"].sum()
@@ -533,8 +488,7 @@ with tabs[0]:
             grand_total = after_disc * (1 + vat_pct / 100.0)
             st.markdown(f"### {T['grand_tot']}: {grand_total:,.2f} {curr}")
 
-            t_key_active = "sale_terms" if q_type == "Sale" else "rental_terms"
-            raw_terms = json.loads(get_setting(t_key_active))
+            raw_terms = json.loads(get_setting("sale_terms" if q_type == "Sale" else "rental_terms"))
             with st.expander(T["edit_terms"]):
                 raw_terms["sec1"] = st.text_area("Main Terms", raw_terms["sec1"], height=120, key=f"q_t1_{q_type}")
                 raw_terms["sec2"] = st.text_area("Special Services", raw_terms["sec2"], height=90, key=f"q_t2_{q_type}")
@@ -552,39 +506,39 @@ with tabs[0]:
             }
             html_out = generate_quotation_html(q_payload)
 
+            if st.button(T["open_print"], type="primary", use_container_width=True, key="open_print_btn"):
+                st.session_state.print_mode_html = html_out
+                st.rerun()
+
             b1, b2 = st.columns(2)
             with b1:
-                if st.button(T["save_q"], type="primary", use_container_width=True):
+                if st.button(T["save_q"], use_container_width=True, key="save_q_btn"):
                     conn = sqlite3.connect(DB_PATH)
-                    conn.execute("""INSERT INTO quotations (quote_no, quote_date, quote_type, client_name, project_name, attention, currency, discount_pct, vat_pct, subtotal, grand_total, prepared_by, items_json, sections_json, terms_json, img_b64)
-                                    VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)""",
+                    conn.execute("INSERT INTO quotations (quote_no, quote_date, quote_type, client_name, project_name, attention, currency, discount_pct, vat_pct, subtotal, grand_total, prepared_by, items_json, sections_json, terms_json, img_b64) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
                                  (q_no, q_payload["quote_date"], q_type, sel_client, sel_proj, attn, curr, disc_pct, vat_pct, subtotal, grand_total, u["name"],
                                   json.dumps(st.session_state.cart), json.dumps(q_payload["sections"]), json.dumps(raw_terms), chosen_img_b64))
                     conn.commit()
                     conn.close()
                     set_setting("quote_seq", int(q_seq) + 1)
-                    st.success(f"Saved {q_no}!")
+                    st.success(f"Saved: {q_no}")
             with b2:
-                st.download_button(T["download"], html_out, file_name=f"{q_no}.html", mime="text/html", use_container_width=True)
+                st.download_button(T["download"], html_out, file_name=f"{q_no}.html", mime="text/html", use_container_width=True, key="dl_q_btn")
 
             subj = urllib.parse.quote(f"ACROW Quotation {q_no} - {sel_proj}")
             body = urllib.parse.quote(f"Dear {attn or sel_client},\n\nPlease find attached our quotation ({q_no}) for project: {sel_proj}.\nTotal Amount: {grand_total:,.2f} {curr}\n\nBest Regards,\n{u['name']}\nACROW Formwork Technology")
             st.markdown(f'<a href="mailto:{client_email}?subject={subj}&body={body}" target="_blank" style="display:block; text-align:center; background:#1A2B4C; color:white; padding:10px; border-radius:6px; text-decoration:none; font-weight:bold;">{T["outlook"]}</a>', unsafe_allow_html=True)
-if st.session_state.cart:
-	with st.expander(T["preview"], expanded=False):
-		st.components.v1.html(html_out, height=1350, scrolling=False)
-
 with tabs[1]:
     st.subheader(T["tab_archive"])
     conn = sqlite3.connect(DB_PATH)
     q_hist = pd.read_sql("SELECT id, quote_no, quote_date, quote_type, client_name, project_name, grand_total, currency, prepared_by FROM quotations ORDER BY id DESC", conn)
     if q_hist.empty:
-        st.info("No saved quotations yet.")
+        st.info("لا توجد عروض أسعار محفوظة بعد / No saved quotations yet.")
     else:
         st.dataframe(q_hist.drop(columns=["id"]), use_container_width=True, hide_index=True)
-        sel_q_no = st.selectbox("Select Quotation No:", q_hist["quote_no"].tolist())
+        sel_q_no = st.selectbox("Select Quotation / اختر رقم العرض:", q_hist["quote_no"].tolist(), key="arch_sel_q")
         full_q = conn.execute("SELECT * FROM quotations WHERE quote_no=?", (sel_q_no,)).fetchone()
         if full_q:
+            st.markdown("**Items Details / تفاصيل المواد المسعّرة:**")
             st.dataframe(pd.DataFrame(json.loads(full_q[13])), use_container_width=True)
             rebuilt_payload = {
                 "quote_no": full_q[1], "quote_date": full_q[2], "quote_type": full_q[3], "client_name": full_q[4],
@@ -593,20 +547,25 @@ with tabs[1]:
                 "sections": json.loads(full_q[14]), "terms": json.loads(full_q[15]), "img_b64": full_q[16]
             }
             rebuilt_html = generate_quotation_html(rebuilt_payload)
-            st.download_button("📥 Download / Print", rebuilt_html, file_name=f"{sel_q_no}.html", mime="text/html")
-            st.components.v1.html(rebuilt_html, height=650, scrolling=True)
+            ca1, ca2 = st.columns(2)
+            with ca1:
+                if st.button("🖨️ فتح في صفحة الطباعة المستقلة", key="arch_print_btn", use_container_width=True):
+                    st.session_state.print_mode_html = rebuilt_html
+                    st.rerun()
+            with ca2:
+                st.download_button(T["download"], rebuilt_html, file_name=f"{sel_q_no}.html", mime="text/html", use_container_width=True, key="arch_dl_btn")
     conn.close()
 
 with tabs[2]:
     st.subheader(T["tab_gallery"])
-    g_title = st.text_input("Image / Project Title")
-    g_file = st.file_uploader("Upload Image", type=["png", "jpg", "jpeg"])
-    if st.button("➕ Save to Gallery") and g_title and g_file:
+    g_title = st.text_input("Image Title / عنوان الصورة", key="gal_title_in")
+    g_file = st.file_uploader("Upload Image", type=["png", "jpg", "jpeg"], key="gallery_uploader")
+    if st.button("➕ Save to Gallery / حفظ في الألبوم", key="gal_save_btn") and g_title and g_file:
         conn = sqlite3.connect(DB_PATH)
         conn.execute("INSERT INTO gallery (title, image_b64) VALUES (?, ?)", (g_title, base64.b64encode(g_file.getvalue()).decode()))
         conn.commit()
         conn.close()
-        st.success("Image saved!")
+        st.success("Saved / تم الحفظ!")
         st.rerun()
 
     conn = sqlite3.connect(DB_PATH)
@@ -622,18 +581,17 @@ with tabs[2]:
                 conn.commit()
                 conn.close()
                 st.rerun()
-
 if u["role"] == "Admin":
     with tabs[3]:
         st.subheader(T["tab_admin"])
-        adm_t1, adm_t2, adm_t3, adm_t4 = st.tabs(["🔄 Odoo & Clients", "📦 Sections & Items", "📜 Default Terms", "👥 Users"])
+        adm_t1, adm_t2, adm_t3, adm_t4 = st.tabs(["🔄 Odoo & Clients", "📦 Sections & Items", "📜 Sale & Rental Terms", "👥 Users & Roles"])
         
         with adm_t1:
-            o_url = st.text_input("Odoo URL", get_setting("odoo_url"))
-            o_db = st.text_input("Odoo DB Name", get_setting("odoo_db"))
-            o_user = st.text_input("Odoo Email", u["email"])
-            o_pass = st.text_input("Odoo Password / API Key", type="password")
-            if st.button("🚀 Sync from Odoo"):
+            o_url = st.text_input("Odoo URL", get_setting("odoo_url"), key="adm_o_url")
+            o_db = st.text_input("Odoo DB Name", get_setting("odoo_db"), key="adm_o_db")
+            o_user = st.text_input("Odoo Email", u["email"], key="adm_o_user")
+            o_pass = st.text_input("Odoo Password / API Key", type="password", key="adm_o_pass")
+            if st.button("🚀 Sync Clients & Projects from Odoo", type="primary", key="adm_sync_btn"):
                 set_setting("odoo_url", o_url)
                 set_setting("odoo_db", o_db)
                 ok, res_msg = sync_odoo_data(o_url, o_db, o_user, o_pass)
@@ -642,86 +600,75 @@ if u["role"] == "Admin":
                 else:
                     st.error(res_msg)
             st.divider()
-            st.markdown("#### Add New Client / Project")
-            nc_name = st.text_input("Client Name")
-            nc_email = st.text_input("Client Email")
-            nc_proj = st.text_input("Project Name")
-            if st.button("➕ Save Client & Project") and nc_name:
+            st.markdown("#### ➕ إضافة عميل ومشروع يدوياً")
+            mc1, mc2 = st.columns(2)
+            m_client = mc1.text_input("اسم العميل الجديد", key="adm_m_client")
+            m_proj = mc2.text_input("اسم المشروع", key="adm_m_proj")
+            if st.button("💾 حفظ العميل والمشروع", key="adm_save_mc_btn") and m_client:
                 conn = sqlite3.connect(DB_PATH)
-                conn.execute("INSERT OR IGNORE INTO clients (name, email, phone) VALUES (?, ?, '')", (nc_name.strip(), nc_email.strip()))
-                cid = conn.execute("SELECT id FROM clients WHERE name=?", (nc_name.strip(),)).fetchone()[0]
-                if nc_proj.strip():
-                    conn.execute("INSERT OR IGNORE INTO projects (client_id, project_name) VALUES (?, ?)", (cid, nc_proj.strip()))
+                conn.execute("INSERT OR IGNORE INTO clients (name, email, phone) VALUES (?, ?, ?)", (m_client.strip(), "", ""))
+                cid = conn.execute("SELECT id FROM clients WHERE name=?", (m_client.strip(),)).fetchone()[0]
+                if m_proj.strip():
+                    conn.execute("INSERT OR IGNORE INTO projects (client_id, project_name) VALUES (?, ?)", (cid, m_proj.strip()))
                 conn.commit()
                 conn.close()
-                st.success("Client & Project saved!")
+                st.success("تم الحفظ بنجاح!")
 
         with adm_t2:
             conn = sqlite3.connect(DB_PATH)
-            new_s = st.text_input("New Section Name")
-            if st.button("➕ Add Section") and new_s.strip():
-                conn.execute("INSERT OR IGNORE INTO sections (name) VALUES (?)", (new_s.strip(),))
+            new_sec_in = st.text_input("➕ إضافة سكشن جديد (New Section Name)", key="adm_new_sec")
+            if st.button("Add Section", key="adm_add_sec_btn") and new_sec_in.strip():
+                conn.execute("INSERT OR IGNORE INTO sections (name) VALUES (?)", (new_sec_in.strip(),))
                 conn.commit()
+                st.success("Added!")
                 st.rerun()
+            st.divider()
             secs_adm = pd.read_sql("SELECT id, name FROM sections ORDER BY name", conn)
             if not secs_adm.empty:
-                s_choice = st.selectbox("Select Section:", secs_adm["name"].tolist(), key="adm_sec")
+                s_choice = st.selectbox("Select Section:", secs_adm["name"].tolist(), key="adm_sec_sel")
                 s_id = int(secs_adm[secs_adm["name"] == s_choice]["id"].iloc[0])
-                c_s1, c_s2 = st.columns([3, 1])
-                new_sec_name = c_s1.text_input("Rename Section:", s_choice)
-                if c_s1.button("💾 Update Name"):
-                    conn.execute("UPDATE sections SET name=? WHERE id=?", (new_sec_name.strip(), s_id))
-                    conn.commit()
-                    st.rerun()
-                if c_s2.button("🗑️ Delete Section"):
-                    conn.execute("DELETE FROM items WHERE section_id=?", (s_id,))
-                    conn.execute("DELETE FROM sections WHERE id=?", (s_id,))
-                    conn.commit()
-                    st.rerun()
-                
-                with st.expander("➕ Add New Item to Section"):
-                    ni_c = st.text_input("Item Code")
-                    ni_n = st.text_input("Item Name")
-                    ni_sp = st.number_input("Sale Price", 0.0, format="%.3f")
-                    ni_rp = st.number_input("Daily Rental Rate", 0.0, format="%.3f")
-                    if st.button("Save New Item") and ni_c and ni_n:
-                        conn.execute("INSERT INTO items (section_id, item_code, item_name, weight, sale_price, rental_daily) VALUES (?, ?, ?, 0, ?, ?)",
-                                     (s_id, ni_c.strip(), ni_n.strip(), ni_sp, ni_rp))
-                        conn.commit()
-                        st.rerun()
-
                 items_adm = pd.read_sql("SELECT id, item_code, item_name, sale_price, rental_daily FROM items WHERE section_id=?", conn, params=(s_id,))
-                ed_adm = st.data_editor(items_adm, hide_index=True, use_container_width=True, num_rows="dynamic")
-                if st.button("💾 Save Table Changes"):
-                    conn.execute("DELETE FROM items WHERE section_id=?", (s_id,))
+                ed_adm = st.data_editor(items_adm, hide_index=True, use_container_width=True, key=f"adm_ed_{s_id}")
+                if st.button("💾 Save Price Changes", type="primary", key="adm_save_prices_btn"):
                     for _, r in ed_adm.iterrows():
-                        if pd.notna(r["item_code"]) and pd.notna(r["item_name"]):
-                            conn.execute("INSERT INTO items (section_id, item_code, item_name, weight, sale_price, rental_daily) VALUES (?, ?, ?, 0, ?, ?)",
-                                         (s_id, str(r["item_code"]), str(r["item_name"]), float(r["sale_price"] or 0), float(r["rental_daily"] or 0)))
+                        conn.execute("UPDATE items SET item_code=?, item_name=?, sale_price=?, rental_daily=? WHERE id=?",
+                                     (r["item_code"], r["item_name"], float(r["sale_price"]), float(r["rental_daily"]), int(r["id"])))
                     conn.commit()
-                    st.success("Items updated!")
+                    st.success("Prices Updated!")
+                with st.expander("➕ إضافة مادة جديدة لهذا السكشن"):
+                    ic1, ic2, ic3, ic4 = st.columns(4)
+                    n_code = ic1.text_input("Code", key="adm_n_code")
+                    n_name = ic2.text_input("Item Name", key="adm_n_name")
+                    n_sale = ic3.number_input("Sale Price", 0.0, format="%.3f", key="adm_n_sale")
+                    n_rent = ic4.number_input("Daily Rental", 0.0, format="%.3f", key="adm_n_rent")
+                    if st.button("Add Item", key="adm_add_item_btn") and n_code and n_name:
+                        conn.execute("INSERT INTO items (section_id, item_code, item_name, weight, sale_price, rental_daily) VALUES (?, ?, ?, 0, ?, ?)",
+                                     (s_id, n_code.strip(), n_name.strip(), n_sale, n_rent))
+                        conn.commit()
+                        st.success("Item Added!")
+                        st.rerun()
             conn.close()
 
         with adm_t3:
-            t_choice = st.radio("Select Type", ["Sale", "Rental"], horizontal=True, key="adm_term_type")
+            t_choice = st.radio("Quotation Type / نوع العرض", ["Sale", "Rental"], horizontal=True, key="adm_t_radio")
             t_key = "sale_terms" if t_choice == "Sale" else "rental_terms"
             curr_t = json.loads(get_setting(t_key))
-            curr_t["sec1"] = st.text_area("Main Terms & Conditions", curr_t["sec1"], height=160, key=f"t_s1_{t_choice}")
-            curr_t["sec2"] = st.text_area("Special Services by ACROW GULF", curr_t["sec2"], height=120, key=f"t_s2_{t_choice}")
-            curr_t["sec3"] = st.text_area("Items Delivered by Client", curr_t["sec3"], height=120, key=f"t_s3_{t_choice}")
-            if st.button("💾 Save Default Terms", key=f"save_t_{t_choice}"):
+            curr_t["sec1"] = st.text_area("Main Terms & Conditions", curr_t["sec1"], height=160, key=f"adm_ts1_{t_choice}")
+            curr_t["sec2"] = st.text_area("Special Services by ACROW GULF", curr_t["sec2"], height=120, key=f"adm_ts2_{t_choice}")
+            curr_t["sec3"] = st.text_area("Items Delivered by Client", curr_t["sec3"], height=120, key=f"adm_ts3_{t_choice}")
+            if st.button("💾 Save Default Terms", key=f"adm_save_t_{t_choice}", type="primary"):
                 set_setting(t_key, json.dumps(curr_t))
-                st.success(f"{t_choice} default terms saved!")
+                st.success(f"Saved {t_choice} Terms!")
 
         with adm_t4:
-            nu_email = st.text_input("User Email")
-            nu_name = st.text_input("Full Name")
-            nu_pw = st.text_input("Password", type="password")
-            nu_role = st.selectbox("Role", ["Sales", "Admin"])
-            if st.button("➕ Add / Update User") and nu_email and nu_pw:
+            nu_email = st.text_input("User Email", key="adm_nu_email")
+            nu_name = st.text_input("Full Name", key="adm_nu_name")
+            nu_pw = st.text_input("Password", type="password", key="adm_nu_pw")
+            nu_role = st.selectbox("Role", ["Sales", "Admin"], key="adm_nu_role")
+            if st.button("➕ Add / Update User", key="adm_save_u_btn") and nu_email and nu_pw:
                 conn = sqlite3.connect(DB_PATH)
                 conn.execute("INSERT OR REPLACE INTO users (email, full_name, password_hash, role) VALUES (?, ?, ?, ?)",
-                             (nu_email.lower(), nu_name, hash_pw(nu_pw), nu_role))
+                             (nu_email.strip().lower(), nu_name.strip(), hash_pw(nu_pw), nu_role))
                 conn.commit()
                 conn.close()
-                st.success("User saved!")
+                st.success("User Saved!")
